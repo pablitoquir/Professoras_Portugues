@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aulas de português professora nativa BR - Clases en Buenos Aires</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#3e4a3f",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#eeffec",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-container": "#008542",
+                        "tertiary-container": "#d1a600",
+                        "on-error-container": "#93000a",
+                        "outline": "#6e7a6e",
+                        "tertiary-fixed-dim": "#f1c100",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "primary-fixed-dim": "#71dc8e",
+                        "outline-variant": "#bdcabc",
+                        "on-tertiary-fixed-variant": "#584400",
+                        "on-secondary-fixed": "#001f27",
+                        "on-tertiary-container": "#4f3e00",
+                        "surface-variant": "#e1e3e4",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#bceaf9",
+                        "on-background": "#191c1d",
+                        "surface-dim": "#d9dadb",
+                        "surface-tint": "#006d35",
+                        "on-secondary-container": "#3e6b78",
+                        "inverse-primary": "#71dc8e",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-bright": "#f8f9fa",
+                        "secondary": "#386471",
+                        "error": "#ba1a1a",
+                        "on-surface": "#191c1d",
+                        "primary-fixed": "#8df9a8",
+                        "on-secondary-fixed-variant": "#1e4d59",
+                        "surface-container": "#edeeef",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#006933",
+                        "background": "#f8f9fa",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed": "#ffe08b",
+                        "tertiary": "#745b00",
+                        "secondary-fixed-dim": "#a0cedc",
+                        "surface-container-high": "#e7e8e9",
+                        "on-primary-fixed": "#00210c",
+                        "on-primary-fixed-variant": "#005226",
+                        "on-tertiary-fixed": "#241a00",
+                        "secondary-container": "#bceaf9",
+                        "inverse-surface": "#2e3132"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "section-gap": "80px",
+                        "stack-lg": "32px",
+                        "unit": "8px",
+                        "margin-desktop": "40px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "caption": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 30px -5px rgba(56, 100, 113, 0.08);
+        }
+        .boutique-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .boutique-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -10px rgba(56, 100, 113, 0.12);
+        }
+        .section-curve {
+            position: relative;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Header (TopNavBar) -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 glass-nav shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-desktop h-full">
+<a class="font-headline-sm text-headline-sm font-bold text-primary" href="#">
+                Classe de português
+            </a>
+<nav class="hidden md:flex items-center gap-stack-lg">
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#sobre">Sobre Nosotros</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#testimonios">Testimonios</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#ubicacion">Ubicación</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all" href="#contacto">
+                Contacto
+            </a>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Professional and modern language studio setting with a vibrant Brazilian cultural theme. The background features abstract Brazilian patterns, lush tropical plants, and a bright, airy atmosphere focusing on education and culture with books and a digital tablet." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrRPdNY2wDPP9yQ_eYysBydCLnVBL8zSwBxlnYSpca9XUhW5c28LTPEFFupjgXC7huXtluDo3TlqpEUXno3jtwxEBXOx9ihwfr4Bs9VmEyO-db93dxSPMdV0zOOFmpiUZZJqggMSY8mnSa_NcWHkMOVFtBqv01zSKhMz3NPQLJnxTcwXDDBAfMhavNH1F2bSy-NUExs9gshX858yyXmLeedEZf296pJIGx16dQ5HUs_cpuhJFCdK9aaLpLV_QxCu7hE-yxsOcMHLg"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-bright/95 via-surface-bright/70 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-desktop w-full py-stack-lg">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-stack-md leading-tight">
+                        Aprendé Portugués Real con una <span class="text-primary">Profesora Nativa</span> en Buenos Aires
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg">
+                        Clases dinámicas, individuales y grupales adaptadas a tus metas en Belgrano/Colegiales.
+                    </p>
+<div class="flex flex-wrap gap-stack-md">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-xl flex items-center gap-2 font-headline-sm text-label-md boutique-card" href="https://wa.me/541137720869">
+<span class="material-symbols-outlined">chat</span>
+                            WhatsApp
+                        </a>
+<a class="bg-tertiary-fixed text-on-tertiary-fixed px-8 py-4 rounded-xl font-headline-sm text-label-md boutique-card" href="#contacto">
+                            Consultar Vacantes
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Sobre Nosotros -->
+<section class="py-section-gap bg-surface-container-lowest" id="sobre">
+<div class="max-w-container-max mx-auto px-margin-desktop grid md:grid-cols-2 gap-gutter items-center">
+<div class="relative">
+<div class="aspect-square rounded-3xl overflow-hidden soft-shadow">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of a professional Brazilian teacher in her late 30s, smiling brightly with a warm and expert expression. She is seated in a modern, clean home office in Buenos Aires with soft natural light. The background is slightly blurred, showing Portuguese language books and a small Brazilian flag. The lighting is high-key and airy, emphasizing a boutique, professional language academy feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU1-o0C0DH4mWamznu9Wiow-9_m9AwVva0JRzdu2kWeXDKwYfl8w9BcY--7D0xMzKIt5Zf30rgcjTALQNTvEBwDB5PpBmMt5GKnNWXbnZL-lDtNmhcjEfTaV9QbuKmk_7300Ly8TRmiiegjDotc2FppCzOal6ZuNTcjqJBrUkK7dRXQen_yI9Wcdifh2G8Pd2-9KLCGOsBYoWw4sz9-vu36RBHICLyphJVG2IRRpMb9C8N341pbMfI84l_mwXsppZUDM8lZvFEs-U"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-tertiary-fixed p-6 rounded-2xl soft-shadow max-w-[200px]">
+<p class="font-label-md text-on-tertiary-fixed text-center">Inmersión cultural garantizada</p>
+</div>
+</div>
+<div class="space-y-stack-md">
+<span class="text-primary font-label-md tracking-widest">BIENVENIDOS</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Classe de português professora nativa BR</h2>
+<div class="w-16 h-1 bg-tertiary-fixed mb-stack-md"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Bienvenidos a Classe de português, el espacio donde el idioma cobra vida. Ofrecemos una experiencia educativa premium diseñada para argentinos que buscan no solo hablar, sino sentir el portugués.
+                    </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-stack-md pt-stack-md">
+<div class="flex items-start gap-stack-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-on-surface">Profesora Nativa</span>
+</div>
+<div class="flex items-start gap-stack-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-on-surface">Metodología Centrada en Vos</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Servicios -->
+<section class="py-section-gap bg-surface-container-low" id="servicios">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface">Nuestros Programas</h2>
+<p class="font-body-md text-on-surface-variant max-w-xl mx-auto">Diseñados para cada necesidad, desde el primer contacto hasta el dominio profesional.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Clases Particulares -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl boutique-card soft-shadow border border-outline-variant/30">
+<div class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined">person</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-2">Clases Particulares</h3>
+<p class="font-body-md text-on-surface-variant">Personalización total adaptada a tu ritmo y objetivos específicos.</p>
+</div>
+<!-- Cursos Grupales -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl boutique-card soft-shadow border border-outline-variant/30">
+<div class="w-12 h-12 bg-secondary/10 text-secondary rounded-xl flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-2">Cursos Grupales</h3>
+<p class="font-body-md text-on-surface-variant">Debate e intercambio oral en grupos reducidos y dinámicos.</p>
+</div>
+<!-- Negocios -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl boutique-card soft-shadow border border-outline-variant/30">
+<div class="w-12 h-12 bg-primary-container/10 text-primary-container rounded-xl flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined">business_center</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-2">Negocios</h3>
+<p class="font-body-md text-on-surface-variant">Entrevistas, presentaciones y redacción comercial estratégica.</p>
+</div>
+<!-- Viajeros -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl boutique-card soft-shadow border border-outline-variant/30">
+<div class="w-12 h-12 bg-tertiary-container/10 text-tertiary-container rounded-xl flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined">flight</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-2">Preparación Viajeros</h3>
+<p class="font-body-md text-on-surface-variant">Vocabulario práctico y rápido para tu próxima aventura en Brasil.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Beneficios (Asymmetric Layout) -->
+<section class="py-section-gap overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-5 space-y-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">¿Por qué elegirnos?</h2>
+<ul class="space-y-stack-md">
+<li class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold">1</div>
+<div>
+<h4 class="font-label-md text-on-surface">Profesora Nativa (Brasil)</h4>
+<p class="text-on-surface-variant font-body-md">Aprende el acento y las expresiones reales.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold">2</div>
+<div>
+<h4 class="font-label-md text-on-surface">Sin miedo a hablar</h4>
+<p class="text-on-surface-variant font-body-md">Ambiente seguro para practicar desde el día 1.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold">3</div>
+<div>
+<h4 class="font-label-md text-on-surface">Inmersión Cultural</h4>
+<p class="text-on-surface-variant font-body-md">Música, cine y costumbres brasileñas integradas.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold">4</div>
+<div>
+<h4 class="font-label-md text-on-surface">Ubicación Céntrica</h4>
+<p class="text-on-surface-variant font-body-md">En el corazón de Belgrano / Colegiales (Av. Cabildo).</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="lg:col-span-7">
+<div class="grid grid-cols-2 gap-stack-md">
+<div class="space-y-stack-md pt-stack-lg">
+<img class="rounded-3xl boutique-card soft-shadow w-full aspect-[4/5] object-cover" data-alt="A clean, minimalist desk showing Portuguese grammar books, a sleek notebook, and a tablet with a language learning app. Natural light pours in from a window, creating a serene and focused study atmosphere. The color palette is composed of soft whites, light woods, and small pops of Brazilian green and yellow, maintaining a luminous boutique brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRMjQM4JxxxjSSc3ByVheT2twQmvu-UthbaznscKL3I4QYuRr0QFXqVKk-4Em0puWHSiUgSxRPSo7Ms0xQfpEE10ZKijy_xtUeUT3rAZabu0qb0w8MfK9VhTtqBL9VcL4Qts8JJDO8UKCEW-HyiGm7mPC0-wVYE-1YMu5BpiKyzg4IR600DKsIjZjtPfWYDl8XVqt68ZpyxvXyNtTIVf9W8ocRTPY14VFl6JYN1XNtpw-InLkWwx4XoEkBQYfsu9aIde1JUffSXmU"/>
+<img class="rounded-3xl boutique-card soft-shadow w-full aspect-square object-cover" data-alt="A group of three diverse adult students sitting in a modern, airy classroom in Buenos Aires, engaged in a lively conversation. They are smiling and gesturing while practicing their Portuguese. The room is decorated with high-end Brazilian art pieces on the walls. The lighting is bright and professional, emphasizing a modern corporate yet vibrant learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDUVsL--19Y23pqwEPFEb2gByqVukv2K0TpIXPfCLjZvgEbVbOj56cMKCt7p594sx_By0BdwotJ9dcVwvm4b2Q8jFNPf366EdX2B-VaLIujqj4gP8IBAOtNWW8_VIm0K-Gtyxw5QHlKLbgS7AQY-ScDG_smVLyyBqBLSxf0Xzy4LwCmFlvIVWW1PMphAk3RbtmD83Ez93G4yj2OD9m13a4nti4lTHpN7K0OqIjEpk4EW3uih0Gcdy3Bk9EI22fcXwquGKlw0oMWWM"/>
+</div>
+<div class="space-y-stack-md">
+<img class="rounded-3xl boutique-card soft-shadow w-full aspect-square object-cover" data-alt="A teacher and a student sitting across from each other in a boutique study space in Buenos Aires. They are reviewing a colorful document together, with coffee cups on the table. The background is a clean white wall with a minimalist shelf holding Brazilian cultural artifacts. The image is luminous with soft daylight, capturing a premium, personalized educational experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDdYgPUbOOXc0DeTRGFGaA87hvJ2cphTTwCgz_pyyK8iLewRRnsNBBqEQv8HB4tZV9moDdvAxn5YCRPPU14jMTwEkuOpo5DIOpaRutmBldQJspAqD6CBXXcuIx0tvky76W7JJLST_iOBHEv8pRUY3UkMnukIw8coLH9NMbMMp7xwI-Y13ZIHT2viqWxAn6q6kh3EyHOZz_cRtRbh5ni9k-j1ZO1jJMBwyLvefM8YKlhE4E3E2ZOZQLsTW64p0KoUmj6dFM1Jxda5I"/>
+<img class="rounded-3xl boutique-card soft-shadow w-full aspect-[4/5] object-cover" data-alt="Macro shot of hands taking notes in a beautifully designed Portuguese language workbook. A bright yellow highlighter and a green pen are being used. The paper is crisp white, and the lighting is high-key. The scene reflects high-quality study materials and a professional, organized learning process within a luminous, modern brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADDcnMl-gzPF38P4d5nuyA4R4-IwQsOMRjxMIxHwGPXRWdpfTDcR-a0gQkYw2Mmcr64n_tOkZoLd_Fer9mToLZTl3z5AqxXuvuU8GdHf3Dk-xnWQrNzjOLLE_uAmjueC-lf7z4E21u0aOP6_PzdFwo7NQkGe96d-PFuNoswcRq8y4pCiFs1iSzzmN_YZV1oLxmKka4MgiFqI-bFylsAnkkdqMv-e3cscXbML6HnwfTwrOKK5l0ESZwTaqUWXSDZdknEIh4GtmA-pU"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonios (Bento Grid Style) -->
+<section class="py-section-gap bg-surface-container" id="testimonios">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface">Lo que dicen mis alumnos</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl boutique-card soft-shadow">
+<div class="flex text-tertiary-fixed mb-stack-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-stack-md">"La corrección de la pronunciación es impecable. Siendo nativa, me ayudó a sonar mucho más natural en poco tiempo."</p>
+<p class="font-label-md text-on-surface">— Ricardo M., Abogado</p>
+</div>
+<div class="bg-primary text-on-primary p-stack-lg rounded-3xl boutique-card soft-shadow">
+<div class="flex text-tertiary-fixed mb-stack-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic mb-stack-md">"Las clases son súper dinámicas, nunca me aburro. La paciencia que tiene para explicar gramática compleja es admirable."</p>
+<p class="font-label-md">— Lucía F., Estudiante de Turismo</p>
+</div>
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl boutique-card soft-shadow">
+<div class="flex text-tertiary-fixed mb-stack-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-stack-md">"Buscaba algo para negocios y superó mis expectativas. Ahora puedo manejar mis reuniones en Brasil sin estrés."</p>
+<p class="font-label-md text-on-surface">— Javier S., Gerente Comercial</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Ubicación e Info -->
+<section class="py-section-gap" id="ubicacion">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="bg-surface-container-lowest rounded-[40px] overflow-hidden shadow-xl border border-outline-variant/30 flex flex-col lg:flex-row">
+<div class="lg:w-1/2 p-stack-lg md:p-16 flex flex-col justify-center">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-md">Donde encontrarnos</h2>
+<div class="space-y-stack-md mb-stack-lg">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-label-md text-on-surface">Dirección</p>
+<p class="text-on-surface-variant">Av. Cabildo 1124, CABA<br/>(Belgrano / Colegiales)</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div>
+<p class="font-label-md text-on-surface">Horarios</p>
+<p class="text-on-surface-variant">Lun a Jue: 9am - 5pm<br/>Sábados: 9am - 5pm</p>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:underline" href="https://maps.google.com" target="_blank">
+<span class="material-symbols-outlined">map</span>
+                            Ver en Google Maps
+                        </a>
+</div>
+<div class="lg:w-1/2 h-[400px] lg:h-auto">
+<div class="w-full h-full bg-surface-container-highest flex items-center justify-center grayscale">
+<img alt="Map of Belgrano Buenos Aires" class="w-full h-full object-cover opacity-80" data-location="Buenos Aires" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBealIGpYby81O0cxV27bpJ7wL9qdar7iPpPCs_K-_myVBBLqcWz0vIPwj8fxOva6NEuWP-qQJaH9F1VG9eZbbE8KUnjMbyLJSOcFS7A93lBCfG_BNleZ17kNqpugj5RZYEg2C0N2kIeilx6mSgg3KBT_ALfJKOm4uqfWe6DIR1n9B6aDMtNHecmgZ9OPB6Hzelkr_u16UXH0gyNGIB57Ba1tyFpyFOBnWx6OhdaRhghaelq-4BYxZzeymYcqmLekLuoivlet-hGZQ"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contacto -->
+<section class="py-section-gap bg-primary text-on-primary" id="contacto">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid lg:grid-cols-2 gap-stack-lg items-center">
+<div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-md">Comenzá hoy tu viaje cultural</h2>
+<p class="font-body-lg text-body-lg mb-stack-lg opacity-90">Completá el formulario o escribinos por WhatsApp para coordinar tu primera clase de nivelación.</p>
+<div class="space-y-stack-md">
+<a class="inline-flex items-center gap-4 bg-surface-container-lowest text-primary px-8 py-4 rounded-2xl font-bold boutique-card" href="https://wa.me/541137720869">
+<span class="material-symbols-outlined">chat</span>
+                                WhatsApp: 011 3772-0869
+                            </a>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-stack-lg rounded-[32px] text-on-surface soft-shadow">
+<form class="space-y-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md mb-1">Nombre</label>
+<input class="w-full rounded-xl border-outline-variant bg-surface focus:ring-primary focus:border-primary px-4 py-3" placeholder="Tu nombre" type="text"/>
+</div>
+<div>
+<label class="block font-label-md mb-1">Teléfono</label>
+<input class="w-full rounded-xl border-outline-variant bg-surface focus:ring-primary focus:border-primary px-4 py-3" placeholder="Tu número" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md mb-1">Email</label>
+<input class="w-full rounded-xl border-outline-variant bg-surface focus:ring-primary focus:border-primary px-4 py-3" placeholder="tu@email.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-md mb-1">Modalidad de interés</label>
+<select class="w-full rounded-xl border-outline-variant bg-surface focus:ring-primary focus:border-primary px-4 py-3">
+<option>Individual</option>
+<option>Grupal</option>
+<option>Viajes / Negocios</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md mb-1">Mensaje</label>
+<textarea class="w-full rounded-xl border-outline-variant bg-surface focus:ring-primary focus:border-primary px-4 py-3" placeholder="¿Qué buscás lograr con el portugués?" rows="3"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold hover:opacity-90 transition-opacity" type="submit">Enviar Consulta</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface w-full py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-container-max mx-auto px-margin-desktop">
+<div class="space-y-stack-md">
+<p class="font-headline-sm text-headline-sm font-bold text-primary">Classe de português</p>
+<p class="font-body-md text-on-surface-variant">Classe de português professora nativa BR. Todos los derechos reservados.</p>
+</div>
+<div class="space-y-stack-md">
+<p class="font-label-md text-on-surface uppercase tracking-wider">Redes Sociales</p>
+<div class="flex flex-wrap gap-stack-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">WhatsApp</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Facebook</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">LinkedIn</a>
+</div>
+</div>
+<div class="space-y-stack-md">
+<p class="font-label-md text-on-surface uppercase tracking-wider">Newsletter</p>
+<div class="flex">
+<input class="bg-surface rounded-l-xl border-outline-variant px-4 py-2 w-full" placeholder="Tu email" type="text"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-r-xl">OK</button>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple form interaction
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias por tu mensaje! Me pondré en contacto con vos pronto.');
+            this.reset();
+        });
+    </script>
+</body></html>
